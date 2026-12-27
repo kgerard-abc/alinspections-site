@@ -1,0 +1,46 @@
+[
+ {
+  "label": "Residence not identified by RIDOH",
+  "when": "April and July 2025",
+  "sort_date": "2025-07-01",
+  "tier": "most_serious",
+  "headline": "Three-bay sink sanitizer out of range",
+  "text": "The three-bay sink did not meet the sanitizer range required for safe food service, and there was no protocol for testing it. Cited under the Rhode Island food code.",
+  "basis": [
+   1
+  ]
+ },
+ {
+  "label": "Residence not identified by RIDOH",
+  "when": "October 2025",
+  "sort_date": "2025-10-01",
+  "tier": "most_serious",
+  "headline": "Medication lockers left unlocked",
+  "text": "Residents' lockers for medication storage were unlocked, which let other residents reach their medications. Cited under medication storage.",
+  "basis": [
+   1
+  ]
+ },
+ {
+  "label": "Residence not identified by RIDOH",
+  "when": "December 2025",
+  "sort_date": "2025-12-01",
+  "tier": "most_serious",
+  "headline": "Blood thinner not given; resident hospitalized with a blood clot",
+  "text": "A resident with a history of stroke left the hospital on blood thinning medication. Record review showed the resident did not get the medication at the residence and was hospitalized with a pulmonary embolism (a blood clot in the lungs). There was a problem in the admission process. Cited under resident records.",
+  "basis": [
+   1
+  ]
+ },
+ {
+  "label": "Andrew Matthew Assisted Living (closed)",
+  "when": "April 29, 2026",
+  "sort_date": "2026-04-29",
+  "tier": "most_serious",
+  "headline": "Space heaters in use",
+  "text": "Space heaters, which are prohibited, were in use in two residents' or staff bedrooms. A Fire Marshal complaint said a staff member's clothing placed on a space heater began smoking and set off the alarm, and a second space heater was found during the walkthrough. Cited under safety requirements.",
+  "basis": [
+   2
+  ]
+ }
+]
